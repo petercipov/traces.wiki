@@ -4,7 +4,7 @@ Traces has support for tracing in your junit tests. Traces are enabled bz using 
 import com.petercipov.traces.junit.TraceRule;
 import com.petercipov.traces.api.Trace;
 
-public class VizuTraceRuleTest {
+public class SomeTest {
    
    @Rule
    public TraceRule traces = new TraceRule();
