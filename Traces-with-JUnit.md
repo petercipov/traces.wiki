@@ -1,4 +1,4 @@
-Traces has support for tracing in your junit tests. Traces are enabled bz using TracesRule and junit @Rule annotation to initialize and log traces. 
+Traces has support for tracing in your JUnit tests. Traces are enabled by using TracesRule and JUnit @Rule annotation to initialize and log traces. 
 
 ```java
 import com.petercipov.traces.junit.TraceRule;
